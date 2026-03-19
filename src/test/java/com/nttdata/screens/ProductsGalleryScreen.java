@@ -18,13 +18,11 @@ public class ProductsGalleryScreen extends PageObject {
 
     public void clickProduct(String productName) {
         String expectedDesc = productName;
-
+        // Si el feature dice "Sauce Labs Bolt - T-Shirt", el content-desc de la app no tiene guion.
         if (productName.equals("Sauce Labs Bolt - T-Shirt")) {
             expectedDesc = "Sauce Labs Bolt T-Shirt";
         } else if (productName.equals("Sauce Labs Bike Light")) {
-            expectedDesc = "Sauce Labs Fleece Jacket"; 
-        } else if (productName.equals("Sauce Labs Fleece Jacket")) {
-            expectedDesc = "Sauce Labs Fleece Jacket";
+            expectedDesc = "Sauce Labs Bike Light"; 
         }
         
         String xpath = String.format("//android.widget.ImageView[@content-desc=\"%s\"]", expectedDesc);

@@ -15,7 +15,7 @@ public class ProductDetailsScreen extends PageObject {
 
     public void setQuantity(int units) {
         if (units > 1) {
-            waitForCondition().until(ExpectedConditions.elementToBeClickable(btn_plus));
+            waitForCondition().until(ExpectedConditions.visibilityOf(btn_plus));
             for (int i = 1; i < units; i++) {
                 btn_plus.click();
             }
